@@ -1,0 +1,784 @@
+@font-face {
+    font-family: canopee;
+    src: url(assets/fonts/canopee.ttf);
+
+    font-family: domain;
+    src: url(assets/fonts/domain.ttf);
+}
+
+#main {
+    background-color: #222;
+    overflow: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#page1 {
+    max-height: 110vh;
+    width: 100vw;
+    background-color: #C4BCB3;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+    position: relative;
+    overflow: hidden;
+}
+
+#nav {
+    height: 100px;
+    width: 100%;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #222;
+}
+
+#nav img {
+    height: 25px;
+    width: 30%;
+}
+
+#nav h5 {
+    font-size: 20px;
+    font-weight: 100;
+    width: 30%;
+    font-family: domain;
+    font-weight: 100;
+}
+
+#nav i {
+    width: 30%;
+    text-align: right;
+}
+
+#elems {
+    /* background-color: crimson; */
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 60px;
+}
+
+#elem1 {
+    width: 30%;
+    height: 100%;
+    /* background-color: teal; */
+}
+
+#elem2 {
+    width: 30%;
+    height: 100%;
+    padding: 0 60px;
+    text-align: center;
+    border-right: 1px solid #a79797;
+    border-left: 1px solid #a79797;
+    /* background-color: teal; */
+}
+
+#elem3 {
+    width: 30%;
+    height: 100%;
+    /* background-color: teal; */
+}
+
+#image-div img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    transition: all ease 0.5s;
+}
+
+#elem1 #image-div {
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+}
+
+#elem3 #image-div {
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+}
+
+#image-div:hover img {
+    scale: 1.1;
+}
+
+#elem1 h4 {
+    font-size: 24px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-family: canopee;
+}
+
+#elem1 h4 span {
+    background-color: orangered;
+    color: #fff;
+    font-weight: 100;
+    font-size: 18px;
+    padding: 4px;
+    border-radius: 5px;
+}
+
+#elem1 p {
+    font-size: 18px;
+    font-weight: 100;
+    font-family: 'domain', serif;
+    color: #656565;
+}
+
+#elem3 h4 {
+    font-size: 24px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-family: canopee;
+}
+
+#elem3 h4 span {
+    background-color: orangered;
+    color: #fff;
+    font-weight: 100;
+    font-size: 18px;
+    padding: 4px;
+    border-radius: 5px;
+}
+
+#elem3 p {
+    font-size: 18px;
+    font-weight: 100;
+    font-family: 'domain', serif;
+    color: #656565;
+}
+
+#elem2 h2 {
+    font-family: canopee;
+    font-size: 65px;
+    font-weight: 100;
+}
+
+#elem2 h3 {
+    font-family: 'domain', serif;
+    font-size: 40px;
+    font-weight: 100;
+    color: #2f2f2f;
+    margin: 25px 0;
+}
+
+#elem2 h6 {
+    font-family: 'domain', serif;
+    font-size: 20px;
+    font-weight: 100;
+    color: #2f2f2f;
+}
+
+#page1 h1 {
+    width: 96%;
+    margin-left: 2%;
+    font-family: canopee;
+    font-size: 550px;
+    font-weight: 100;
+    letter-spacing: -25px;
+    background-color: #1C1C1A;
+    color: #C5BDB3;
+    line-height: 460px;
+}
+
+#page2 {
+    height: 135vh;
+    width: 100%;
+    background-color: #C4BCB3;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 30px;
+}
+
+#page2-left {
+    height: 100%;
+    width: 35%;
+    padding-right: 50px;
+    /* background-color: crimson; */
+    border-right: 1px solid #222;
+}
+
+#page2-left h2 {
+    font-size: 100px;
+    font-family: canopee;
+    line-height: 120px;
+    font-weight: 100;
+}
+
+#page2-left h2 span {
+    font-size: 180px;
+}
+
+#page2-left img {
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#page2-left p span {
+    padding: 5px;
+    font-size: 60px;
+    background-color: #2f2f2f;
+    color: #C5BDB3;
+    margin-right: 5px;
+    font-family: canopee;
+    font-weight: 100;
+}
+
+#page2-left p {
+    font-size: 25px;
+    font-family: 'domain', serif;
+    color: #2f2f2f;
+    margin-top: 30px;
+    line-height: 40px;
+}
+
+#page2-right {
+    height: 100%;
+    width: 70%;
+    padding: 0 60px;
+}
+
+#page2-right img {
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#page2-right h1 {
+    text-align: center;
+    font-family: canopee;
+    font-size: 100px;
+    letter-spacing: -1px;
+    font-weight: 100;
+}
+
+#page3 {
+    background-color: #C4BCB3;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+    position: relative;
+}
+
+#page3 h1 {
+    font-size: 400px;
+    font-weight: 100;
+    letter-spacing: -7px;
+    background-color: #1c1c19;
+    font-family: canopee;
+    color: #C4BCB3;
+    width: fit-content;
+    margin-left: 2%;
+    padding: 0 20px;
+    line-height: 320px;
+}
+
+#page3 img {
+    height: 350px;
+    position: absolute;
+    top: -5%;
+    right: 3.5%;
+}
+
+#page4 {
+    height: 130vh;
+    width: 100%;
+    background-color: #C4BCB3;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+    display: flex;
+}
+
+#page4-left {
+    height: 100%;
+    width: 65%;
+    /* background-color: rgb(0, 255, 255); */
+}
+
+#box {
+    height: 50%;
+    width: 100%;
+    display: flex;
+    padding: 7% 3%;
+    /* background-color: crimson; */
+}
+
+#box1 {
+    width: 45%;
+    height: 100%;
+    padding-right: 3%;
+    /* background-color: teal; */
+}
+
+#box1 h1 {
+    font-family: canopee;
+    font-size: 60px;
+    font-weight: 100;
+}
+
+#box1 h3 {
+    font-family: 'domain', serif;
+    font-size: 40px;
+    font-weight: 100;
+    color: #2f2f2f;
+    margin: 25px 0;
+
+}
+
+#box1 p {
+    font-family: 'domain', serif;
+    font-size: 20px;
+}
+
+#box1 p span {
+    font-family: canopee;
+    font-weight: 900;
+    margin: 0 2px;
+}
+
+#box2 {
+    width: 55%;
+    height: 100%;
+    padding: 10px 40px;
+    border-left: 1px solid #222;
+}
+
+#box2-img {
+    height: 50%;
+    width: 100%;
+    border: 1px solid black;
+    overflow: hidden;
+}
+
+#box2-img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    transition: all ease 0.5s;
+}
+
+#box2-img:hover img {
+    scale: 1.1;
+}
+
+#box2 p {
+    font-size: 19px;
+    font-family: 'domain', serif;
+    color: #1C1C1A;
+    padding: 6% 0;
+    line-height: 1.5;
+    font-weight: 100;
+}
+
+#box2 h1 {
+    margin-top: 2%;
+    font-size: 30px;
+}
+
+#image {
+    height: 500px;
+    width: 90%;
+    object-fit: cover;
+    overflow: hidden;
+    margin-left: 3%;
+}
+
+#image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#page4-right {
+    width: 32%;
+    margin-top: 3%;
+    padding-left: 2%;
+    margin-bottom: 1.4%;
+    /* background-color: hotpink; */
+    border-left: 1px solid #222;
+}
+
+#page4-right h1 {
+    font-size: 90px;
+    font-weight: 500;
+    font-family: canopee;
+    text-align: center;
+}
+
+#page4-right h1 span {
+    font-size: 180px;
+    font-weight: 500;
+    font-family: canopee;
+}
+
+#page4-right p {
+    font-size: 25px;
+    font-family: 'domain', serif;
+    font-weight: 100;
+    color: #1C1C1A;
+    text-align: start;
+    padding-left: 5%;
+    line-height: 1.2;
+    margin-bottom: 35px;
+}
+
+#circle {
+    height: 200px;
+    width: 100%;
+    border-radius: 50%;
+    background-color: #C9C1B7;
+    border: 1px solid #2f2f2f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    overflow: hidden;
+}
+
+#circle h1 {
+    font-size: 80px;
+    font-family: canopee;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    transform: translateX(-26%);
+    transition: all ease 0.6s;
+}
+
+#circle img {
+    height: 50px;
+    transform: translateX(-120%);
+    transition: all ease 0.6s;
+}
+
+#circle:hover img {
+    transform: translateX(80%);
+}
+
+#circle:hover h1 {
+    transform: translateX(120%);
+}
+
+#page5 {
+    height: 25vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #C4BCB3;
+    padding: 40px 20px;
+    border-top: 1px solid #2f2f2f;
+    border-bottom: 1px solid #2f2f2f;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+}
+
+#page5 .text {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.text .text-content {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.text h1 {
+    font-size: 20px;
+    font-family: 'domain', serif;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.text span {
+    font-size: 48px;
+    font-family: 'canopee', serif;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.text h2 {
+    font-size: 120px;
+    font-family: 'domain', serif;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1;
+    color: #2f2f2f;
+}
+
+#page6 {
+    min-height: 140vh;
+    width: 100%;
+    background-color: #C4BCB3;
+    padding: 0 2%;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+}
+
+#page6 #section1 {
+    height: 100vh;
+    width: 100%;
+    /* background-color: crimson; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+}
+
+#page6 #section1 #left-side {
+    height: 100%;
+    width: 50%;
+    /* background-color: teal; */
+}
+
+#content {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-evenly;
+}
+
+#content img {
+    height: 330px;
+    width: 220px;
+    border: 1px solid #222;
+    object-fit: cover;
+}
+
+#content h1 {
+    font-size: 470px;
+    font-family: 'canopee', serif;
+    font-weight: 500;
+    letter-spacing: -20px;
+    color: #1C1C1A;
+}
+
+#left-side h2 {
+    font-size: 465px;
+    font-family: 'canopee', serif;
+    font-weight: 500;
+    letter-spacing: -20px;
+    margin-top: -20%;
+    color: #1C1C1A;
+}
+
+#right-side {
+    position: relative;
+}
+
+#right-side img {
+    height: 690px;
+    width: 100%;
+    border: 1px solid #222;
+    object-fit: cover;
+    margin-top: 7%;
+}
+
+#page6 #section2 {
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    /* background-color: crimson; */
+    position: relative;
+}
+
+#page6 #section2 img {
+    height: 300px;
+    width: 380px;
+    border: 1px solid #222;
+    object-fit: cover;
+}
+
+#page6 #section2 h1 {
+    font-size: 430px;
+    font-family: 'canopee', serif;
+    font-weight: 500;
+    letter-spacing: -25px;
+    color: #1C1C1A;
+    /* background-color: teal; */
+    margin-top: -5%;
+}
+
+#page7 {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    background-color: #C4BCB3;
+    /* padding: 0 2%; */
+    margin-top: -2%;
+    padding: 0 2%;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+}
+
+#page7 #bigtext {
+    height: 100%;
+    width: 62%;
+    background-color: #1C1C19;
+    padding-left: 12px;
+}
+
+#page7 #bigtext h1 {
+    font-family: canopee;
+    font-size: 360px;
+    font-weight: 100;
+    letter-spacing: -15px;
+    color: #C1B9B0;
+    margin-top: -3%;
+
+}
+
+#page7 #info {
+    height: 100%;
+    width: 38%;
+    /* background-color: chocolate; */
+    padding: 5px 3%;
+}
+
+#page7 #info p {
+    font-family: 'domain', serif;
+    font-size: 35px;
+    text-align: left;
+    font-weight: 100;
+}
+
+#page7 #info h2 {
+    font-family: 'canopee', serif;
+    font-size: 80px;
+    font-weight: 100;
+    text-align: left;
+}
+
+#page8 {
+    width: 100%;
+    background-color: #C4BCB3;
+    border-top: 1px solid #2f2f2f;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+}
+
+#finalpage {
+    padding: 15px 0;
+    width: 100%;
+    background-color: #C4BCB3;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-top: 1px solid #2f2f2f;
+    border-bottom: 1px solid #2f2f2f;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+}
+
+#finalpage::-webkit-scrollbar {
+    display: none;
+}
+
+#finalpage h1 {
+    font-size: 100px;
+    font-family: 'domain', serif;
+    font-weight: 100;
+    display: inline-block;
+    margin-right: 20px;
+    animation: scroll;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+#finalpage h1 span {
+    font-size: 100px;
+    font-family: canopee;
+    font-weight: 100;
+    background-color: #2f2f2f;
+    color: #C4BCB3;
+    padding: 0 12px;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(calc(-100% - 24px));
+    }
+}
+
+#finalpage:hover h1 {
+    animation-play-state: paused;
+}
+
+#footer {
+    max-height: max-content;
+    width: 100%;
+    background-color: #C4BCB3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2%;
+    position: relative;
+    background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-blend-mode: multiply;
+}
+
+#footer h1 {
+    font-family: canopee;
+    cursor: pointer;
+}
+
+#footer ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+}
+
+#footer li {
+    font-size: 20px;
+    font-family: 'domain', serif;
+    cursor: pointer;
+}

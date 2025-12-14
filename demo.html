@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Slide Hover Effect</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Basic page styling */
+        body {
+            background-color: #403A34;
+            font-family: 'Georgia', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Container for all cards */
+        .card-container {
+            display: flex;
+            padding: 20px;
+        }
+
+        /* Individual card styling */
+        .card {
+            width: 300px;
+            padding: 25px;
+            background-color: #EAE3D9;
+            border: 2px dashed #C8BFB3;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            /* Required for z-index to work */
+
+            /* Smooth transition for the slide effect */
+            transition: transform 0.4s ease-in-out;
+        }
+
+        /* --- Core Logic --- */
+
+        /* 1. Overlap the cards using a negative margin */
+        .card:not(:first-child) {
+            margin-left: -160px;
+            /* Adjust this to control how much they overlap */
+        }
+
+        /* 2. Set stacking order: left cards appear on top of right cards */
+        .card:nth-child(1) {
+            z-index: 4;
+        }
+
+        .card:nth-child(2) {
+            z-index: 3;
+        }
+
+        .card:nth-child(3) {
+            z-index: 2;
+        }
+
+        .card:nth-child(4) {
+            z-index: 1;
+        }
+
+        /* 3. The Hover Effect: This is the key part! */
+        /* Selects the card that is the DIRECT next sibling of the card being hovered */
+        .card:hover+.card {
+            transform: translateX(140px);
+            /* Adjust this to control slide distance */
+        }
+
+        /* Styling for the content inside the cards */
+        .quote {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #444;
+            min-height: 120px;
+        }
+
+        .author {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .author img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        .author-details strong {
+            display: block;
+            font-size: 14px;
+            color: #222;
+        }
+
+        .author-details span {
+            font-size: 12px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card-container">
+        <div class="card">
+            <p class="quote">"Blurring the line between art and tech. Niccolo has an unmatched eye for detail and precise execution in his work."</p>
+            <div class="author">
+                <img src="https://i.pravatar.cc/50?img=1" alt="Author">
+                <div class="author-details">
+                    <strong>SAM DAY</strong>
+                    <span>Creative Director</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <p class="quote">"Niccolò's eye for design and his impeccable aesthetic place him among the leaders in
+                today's industry."</p>
+            <div class="author">
+                <img src="https://i.pravatar.cc/50?img=2" alt="Author">
+                <div class="author-details">
+                    <strong>SOFIA PAPADOPOULOU</strong>
+                    <span>Designer & Art Director</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <p class="quote">"High-skilled designer who creates novel experiences with ease and craft. His signature is
+                more vivid on each new project."</p>
+            <div class="author">
+                <img src="https://i.pravatar.cc/50?img=3" alt="Author">
+                <div class="author-details">
+                    <strong>BRUNO ARIZIO</strong>
+                    <span>Creative Director at Studio BA</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <p class="quote">"A very promising Creative Interactive Designer given his unique aesthetic taste and innate
+                functionality."</p>
+            <div class="author">
+                <img src="https://i.pravatar.cc/50?img=4" alt="Author">
+                <div class="author-details">
+                    <strong>ENEA ROSSI</strong>
+                    <span>Co-Founder at Adoratorio</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
